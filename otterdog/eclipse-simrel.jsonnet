@@ -76,6 +76,7 @@ orgs.newOrg('technology.simrel', 'eclipse-simrel') {
     },
     orgs.newRepo('simrel.build') {
       allow_auto_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       description: "The aggregation model and build infrastructure.",
       has_discussions: true,
